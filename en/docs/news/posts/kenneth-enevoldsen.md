@@ -15,6 +15,10 @@ Kenneth Enevoldsen was building Danish language models before ChatGPT made them 
 
 ---
 
+<figure style="float: right; margin: 0 0 1.5rem 2rem; max-width: 280px;">
+  <img src="../images/kenneth-enevoldsen.png" alt="Kenneth Enevoldsen" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+</figure>
+
 Kenneth Enevoldsen no longer pours milk on his oatmeal. As a student, he worked out that water would be far less resource-intensive. Likewise, he also weighs his coffee to a tenth of a gram. And the habit has stuck.
 
 "You can't learn anything if you don't measure it," he says, with a characteristic mix of cheek and thoughtfulness.

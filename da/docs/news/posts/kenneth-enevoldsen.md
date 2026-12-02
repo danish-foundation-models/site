@@ -15,6 +15,10 @@ Kenneth Enevoldsen byggede danske sprogmodeller, før ChatGPT gjorde dem til all
 
 ---
 
+<figure style="float: right; margin: 0 0 1.5rem 2rem; max-width: 280px;">
+  <img src="../images/kenneth-enevoldsen.png" alt="Kenneth Enevoldsen" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+</figure>
+
 Kenneth Enevoldsen hælder ikke længere mælk på sin havregryn. I sin studietid regnede han ud, at vand ville være markant mindre ressourcekrævende. Kaffen måler han i øvrigt også på tiendedele af gram. Og vanen har hængt ved.
 
 "Du kan ikke lære noget, hvis du ikke måler det," siger han med en karakteristisk blanding af kækhed og tænksomhed.
